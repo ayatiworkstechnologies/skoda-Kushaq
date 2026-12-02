@@ -270,7 +270,7 @@
       <button class="dialog-close" type="button" aria-label="Close dialog" popovertarget="test-drive-dialog" popovertargetaction="hide">×</button>
       <form class="test-drive-form" id="test-drive-form" action="api/test-drive.php" method="post">
         <h2 id="dialog-title">Book a Test Drive</h2>
-        <p class="body-copy">Experience the Škoda Kodiaq — Lounge, Sportline or Selection L&amp;K — in Raipur.</p>
+        <p class="body-copy">Experience the Škoda Kodiaq — Lounge, Sportline or Selection L&amp;K — in Raipur, Bhilai or Jagdalpur.</p>
         <div class="test-drive-fields">
           <label class="test-drive-field col-span-full">
             <span class="sr-only">Full name</span>
@@ -278,14 +278,16 @@
           </label>
           <div class="test-drive-field">
             <label class="sr-only" for="test-drive-city">City</label>
-            <input id="test-drive-city" name="city" value="Raipur" readonly>
+            <select id="test-drive-city" name="city" required>
+              <option value="" disabled selected>Select city</option>
+              <option>Raipur</option>
+              <option>Bhilai</option>
+              <option>Jagdalpur</option>
+            </select>
           </div>
           <div class="test-drive-field">
             <label class="sr-only" for="test-drive-dealer">Dealer</label>
-            <select id="test-drive-dealer" name="dealer" required>
-              <option value="" disabled>Dealer</option>
-              <option selected>KNS Škoda, Mowa</option>
-            </select>
+            <input id="test-drive-dealer" name="dealer" value="KNS Škoda" readonly>
           </div>
           <label class="test-drive-field">
             <span class="sr-only">Email address</span>
