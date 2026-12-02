@@ -272,7 +272,7 @@
         <h2 id="dialog-title">Book a Test Drive</h2>
         <p class="body-copy">Experience the Škoda Kodiaq — Lounge, Sportline or Selection L&amp;K — in Raipur, Bhilai or Jagdalpur.</p>
         <div class="test-drive-fields">
-          <label class="test-drive-field col-span-full">
+          <label class="test-drive-field">
             <span class="sr-only">Full name</span>
             <input name="name" autocomplete="name" placeholder="Full name" required>
           </label>
@@ -285,10 +285,7 @@
               <option>Jagdalpur</option>
             </select>
           </div>
-          <div class="test-drive-field">
-            <label class="sr-only" for="test-drive-dealer">Dealer</label>
-            <input id="test-drive-dealer" name="dealer" value="KNS Škoda" readonly>
-          </div>
+          <input type="hidden" name="dealer" value="KNS Škoda">
           <label class="test-drive-field">
             <span class="sr-only">Email address</span>
             <input name="email" type="email" autocomplete="email" placeholder="Email address" required>
